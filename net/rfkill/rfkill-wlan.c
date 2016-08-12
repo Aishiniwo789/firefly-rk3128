@@ -600,8 +600,8 @@ int rockchip_wifi_mac_addr(unsigned char *buf)
         char *tempBuf = kmalloc(512, GFP_KERNEL);
         if(tempBuf) {
             GetSNSectorInfo(tempBuf);
-            for (i = 445; i <= 450; i++)
-                wifi_custom_mac_addr[i-445] = tempBuf[i];
+            for (i = 506; i <= 511; i++)
+                wifi_custom_mac_addr[i-506] = tempBuf[i];
             kfree(tempBuf);
         } else {
             return -1;

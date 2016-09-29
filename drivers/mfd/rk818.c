@@ -1066,6 +1066,7 @@ static struct rk818_board *rk818_parse_dt(struct rk818 *rk818)
 		return NULL;
 	}
 	else {
+		gpio_request(cpu_det_gpio, "cpu_det");
 		gpio_direction_output(cpu_det_gpio,1);
 		printk("cpu_det_gpio up\n");
 	}
@@ -1078,6 +1079,7 @@ static struct rk818_board *rk818_parse_dt(struct rk818 *rk818)
 		return NULL;
 	}
 	else {
+		gpio_request(power_hold_gpio, "power_hold");
 		gpio_direction_output(power_hold_gpio,1);
 		printk("power_hold_gpio up\n");
 	}
@@ -1119,6 +1121,8 @@ void rk818_device_shutdown(void)
 
 	gpio_direction_output(cpu_det_gpio,0);
 	//printk("%s-%d: cpu_det_gpio pull down\n", __FUNCTION__, __LINE__);
+	rk818_i2c_write(rk818,RK818_DCDC_EN_REG, 1, 0);
+	rk818_i2c_write(rk818,RK818_LDO_EN_REG, 1, 0);
 
 	for (i = 0; i < 10; i++) {
 		pr_info("%s\n", __func__);

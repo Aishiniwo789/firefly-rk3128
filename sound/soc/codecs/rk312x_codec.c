@@ -71,7 +71,7 @@ static int line_in_status = 0;
  *  31: 6dB
  *  Step: 1.5dB
 */
-#define  OUT_VOLUME    25
+#define  OUT_VOLUME    24
 
 /* capture vol set
  * 0: -18db

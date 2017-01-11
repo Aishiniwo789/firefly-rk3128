@@ -26,7 +26,7 @@
                 * esp8089 ==> esp8089;
                 * other   ==> for other wifi;
                 */
-                wifi_chip_type = "bcmwifi";
+                wifi_chip_type = "ap6212a";
                 sdio_vref = <3300>; //1800mv or 3300mv
 
                 //keep_wifi_power_on;

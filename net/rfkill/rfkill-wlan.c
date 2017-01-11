@@ -104,6 +104,8 @@ int get_wifi_chip_type(void)
         type = WIFI_AP6210;
     } else if (strcmp(wifi_chip_type_string, "ap6212") == 0) {
         type = WIFI_AP6212;
+    } else if (strcmp(wifi_chip_type_string, "ap6212a") == 0) {
+        type = WIFI_AP6212A;
     } else if (strcmp(wifi_chip_type_string, "rk901") == 0) {
         type = WIFI_RK901;    
     } else if (strcmp(wifi_chip_type_string, "rk903") == 0) {

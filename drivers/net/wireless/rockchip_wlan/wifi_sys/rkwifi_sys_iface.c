@@ -41,7 +41,12 @@ static ssize_t wifi_chip_read(struct class *cls, struct class_attribute *attr, c
             count = sprintf(_buf, "%s", "AP6212");
             printk("Current WiFi chip is AP6212.\n");
         }
-	
+
+        if(type == WIFI_AP6212A) {
+            count = sprintf(_buf, "%s", "AP6212A");
+            printk("Current WiFi chip is AP6212A.\n");
+        }
+
 	if(type == WIFI_AP6234) {
 	    count = sprintf(_buf, "%s", "AP6234");
 	    printk("Current WiFi chip is AP6234.\n");

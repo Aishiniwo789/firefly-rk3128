@@ -57,6 +57,11 @@ if (chip == WIFI_AP6212) {
         sprintf(nvram, "%s%s", ANDROID_FW_PATH, "nvram_ap6212.txt");
 }
 
+if (chip == WIFI_AP6212A) {
+    sprintf(fw, "%s%s", ANDROID_FW_PATH, "fw_bcm43438a1.bin");
+    sprintf(nvram, "%s%s", ANDROID_FW_PATH, "nvram_ap6212a.txt");
+}
+
 if (chip == WIFI_AP6234) {
     sprintf(fw, "%s%s", ANDROID_FW_PATH, "fw_bcm43341b0_ag.bin");
 	sprintf(nvram, "%s%s", ANDROID_FW_PATH, "nvram_AP6234.txt");
